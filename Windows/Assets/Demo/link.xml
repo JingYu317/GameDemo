@@ -1,0 +1,9 @@
+<linker>
+  <assembly fullname="UnityEngine.PhysicsModule">
+    <!-- CreatePrimitive adds these colliders inside the engine before gameplay removes or configures them. -->
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
+    <type fullname="UnityEngine.MeshCollider" preserve="all" />
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
+  </assembly>
+</linker>

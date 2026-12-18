@@ -1,0 +1,512 @@
+[
+  {
+    "file": "enemies/Animated Mech Pack - March 2021/Textured/glTF/George.glb",
+    "sha256": "230933433316257a6233481600a5802a41852b6af49e92085d7ae6c88523d5dd",
+    "textures": [
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "enemies/Animated Mech Pack - March 2021/Textured/glTF/Leela.glb",
+    "sha256": "4cfec379f11b8fdea245fa5bfcf2f4ab7284ddfaeeb77c3cd3a0c82510a4ff02",
+    "textures": [
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "enemies/Animated Mech Pack - March 2021/Textured/glTF/Mike.glb",
+    "sha256": "66cfba4d406b084ded632eaf6636684eb5389fa911dcd416e86d6e18edd736f4",
+    "textures": [
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "enemies/Animated Mech Pack - March 2021/Textured/glTF/Stan.glb",
+    "sha256": "9f5aed9126bf1cb95000e0b6593ee84e2c5eb07ee5d3dfb2c07b010b88ceac4c",
+    "textures": [
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "enemies/Sci-Fi Essentials Kit[Standard]/glTF/Enemy_EyeDrone.glb",
+    "sha256": "32737b74e6cc5c6515e09c39322bda85344520faa05d23c5ca29e26200f9fc85",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "enemies/Sci-Fi Essentials Kit[Standard]/glTF/Enemy_QuadShell.glb",
+    "sha256": "ba26fbb696ddda954da017d4d942419ed5dd8c2938b804dfaeec3820c1aa0854",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "enemies/Sci-Fi Essentials Kit[Standard]/glTF/Enemy_Trilobite.glb",
+    "sha256": "a9eeb1c84e47788156081183d8b51ad049aa4367a91968d920e5a8153821acf1",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/Barrel_01/Barrel_01.glb",
+    "sha256": "455edf0c8049502d4d48884f628a27970d3907e4ce3c9dfcdccf5ba546f4023f",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/concrete_road_barrier_02/concrete_road_barrier_02.glb",
+    "sha256": "c3e28fcb6640932fdd3fcb8b94684faa3cd2e9b32da95b54d3ce178ef503baf6",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/hanging_industrial_lamp/hanging_industrial_lamp.glb",
+    "sha256": "957e29e46a41007dcf6775ad2dfe49f34780cdf092b73c17931d670cff4449fe",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/industrial_caged_sconce/industrial_caged_sconce.glb",
+    "sha256": "072db8ca15febd881e7b22f5ca69aaf2c39f29e078d1ca11a8f5a7d979e9eb17",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/industrial_storage_cart/industrial_storage_cart.glb",
+    "sha256": "e0df7552a87cafb4a2f55ce593d233d999c4355c9160daf9dfb5c4dc4e061e4c",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/industrial_wall_lamp/industrial_wall_lamp.glb",
+    "sha256": "b2883ab086e7c34fb01944ef6a1564ec30f105ce77fff30a864f35bb68afa664",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/medical_box/medical_box.glb",
+    "sha256": "8616a7be7e9bbbb529624922e313f7d4234027e9c35329b6ec17011e216257a6",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/metal_toolbox/metal_toolbox.glb",
+    "sha256": "e84284c46b4345416840e4ccd70cba67ee812b17d2b6fd847309219804ad623a",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/metal_tool_chest/metal_tool_chest.glb",
+    "sha256": "a10dc3e9f5a657056444906515162d14c240105c12cc6bd22ab388610db52fb2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/modular_industrial_pipes_01/modular_industrial_pipes_01.glb",
+    "sha256": "da5905484c8aafd6526d4dee96e507042637b61b399eefdd53ddd6479aafdde3",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/old_military_compressor/old_military_compressor.glb",
+    "sha256": "b331a16ad96104622c4d3d6d49f82d53fa1a91e79067d812734a4bf45f3ef8e2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/portable_generator/portable_generator.glb",
+    "sha256": "ff52f7dad7df40b13f52221cf92524194c75e73938450e950661f6359ea05eb2",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/portable_welding_cart/portable_welding_cart.glb",
+    "sha256": "69d47baa81af81bf7626829d667ccf308b31dfb3c06de794411f6647116a2934",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/power_box_01/power_box_01.glb",
+    "sha256": "8b24b151fda1fc42e7908f078136a4d3be3bcecda18491c062d18ee34fea136a",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/propane_tank/propane_tank.glb",
+    "sha256": "21cb4ee849e2525f0176dfe6a78e71bc66178fcdfe66386dc34db3b8638da316",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/steel_frame_shelves_01/steel_frame_shelves_01.glb",
+    "sha256": "7d35fc786b7fc21bbf06ca0806b8bcf54b0d4af61d47943ee547adff09eae3b3",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/tool_cart/tool_cart.glb",
+    "sha256": "fa5cd08a4fae7f17ceccf1b72c9776e02923a6ea13b4da25e64b52cfda947cef",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/utility_box_01/utility_box_01.glb",
+    "sha256": "6a82a975778de9c30f57492ba565e48a05b546f061f0165e3044a13220a3cce4",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/wooden_crate_01/wooden_crate_01.glb",
+    "sha256": "350649e8949a525434709f9f0e19a7c6ff998905bf9aac28dd476e299a19f767",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  },
+  {
+    "file": "env/wooden_crate_02/wooden_crate_02.glb",
+    "sha256": "36bc26c5231fcbbe7a12ef62fb5b1623b945cb41946b3dea62255e63dc403dd1",
+    "textures": [
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ],
+      [
+        2048,
+        2048
+      ]
+    ]
+  }
+]

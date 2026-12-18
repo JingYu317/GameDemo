@@ -1,0 +1,3 @@
+Copyright 2019 The Saira Stencil Project Authors (https://github.com/Omnibus-Type/Saira)
+Saira Stencil One
+http://scripts.sil.org/OFL

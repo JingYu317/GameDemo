@@ -1,0 +1,115 @@
+# Civil works only. All workshop props come from downloaded FBX files.
+from pathlib import Path
+import json
+src=Path(__file__).resolve().parent
+dst=src.parents[1]/'Assets/Demo/Resources/NightShift/Shear02'
+shared=dst.parent/'SortingA'
+P={'rooms':[],'color':'897651','floor':'535d68'}
+SNUM=2
+s=(src.parent/'District/level.py').read_text(encoding='utf-8-sig')
+exec(s[:s.index('src=ROOT')]+s[s.index('R=P['):s.index('cube=[')]+s[s.index('def stamp'):s.index('def rail')])
+# Chamfered section extrusion in plan view, mitred corners and I profiles.
+def extrude(poly,z,h,m,b=.018):
+ n=len(poly)
+ geom([(x,y,v) for v in (z,z+h) for x,y in poly],[tuple(reversed(range(n))),tuple(range(n,n*2))]+[(i,(i+1)%n,n+(i+1)%n,n+i) for i in range(n)],m,min(b,h*.28))
+def slab(x,y,z,w,d,h,m,c=.048):
+ a=w/2;l=d/2;t=min(c,a*.35,l*.35)
+ extrude([(x+i,y+j) for i,j in [(-a+t,-l),(a-t,-l),(a,-l+t),(a,l-t),(a-t,l),(-a+t,l),(-a,l-t),(-a,-l+t)]],z,h,m)
+def beam(x,y,h,r):
+ local(x,y)
+ extrude([(u*r,v*r) for u,v in [(-1,-1),(1,-1),(1,-.72),(.21,-.72),(.21,.72),(1,.72),(1,1),(-1,1),(-1,.72),(-.21,.72),(-.21,-.72),(-1,-.72)]],0,h,'rim',.026)
+ slab(0,0,0,r*2.4,r*2.4,.29,'ink')
+ slab(0,0,h,r*2.26,r*2.25,.18,'gun')
+ ao(0,0,r*2.4,r*2.4,.97)
+ local(0,0)
+def paint(x,y,w,d,m,angle=0):
+ local(x,y,0,angle);slab(0,0,.012,w,d,.006,m,.001);local(0,0)
+zones=[(-218,-186,12,'01  INBOUND'),(-186,-138,14,'02  SHEAR'),(-138,-94,21,'03  PRESS'),(-94,-46,12,'04  HOT LINE'),(-46,-22,8,'05  SERVICE'),(-22,22,22,'06  FINISH')]
+def pavement(lo,hi,start,end,m):
+ for x in range(lo,hi,3):
+  for y in range(start,end,3):
+   w=min(hi-x,3);d=min(end-y,3)
+   slab(x+w/2,y+d/2,-.22,w-.018,d-.018,.22,m,.018)
+def wall(a,b,y):
+ if b<=a:return
+ slab((a+b)/2,y+.43,-.32,b-a,.84,5.7,'ink')
+ for x in range(a,b,4):
+  n=min(b-x,4)
+  slab(x+n/2,y+.045,.04,n-.06,.21,4.71,'gun')
+  beam(x+.26,y-.17,5.4,.25)
+ for h in (1.1,4.32,5.14):slab((a+b)/2,y-.19,h,b-a,.31,.17,'rim')
+def rail(a,b,y):
+ for z in (.24,.78):slab((a+b)/2,y,z,b-a,.11,.094,'trim')
+ for x in range(a,b,2):slab(x+.1,y,0,.12,.16,.86,'gun')
+def slot(lo,hi,y):
+ slab((hi+lo)/2,y,-1.36,hi-lo,2,.17,'ink')
+ for j in [-1,1]:
+  slab((hi+lo)/2,y+j*.94,-1.3,hi-lo,.12,1.32,'gun')
+  slab((hi+lo)/2,y+j*.45,-.92,hi-lo,.29,.27,'rust',.09)
+  slab((hi+lo)/2,y+j*.82,-.52,hi-lo,.04,.07,'teal',.01)
+ for n in range((hi-lo)*4):slab(lo+.125+n*.25,y,-.092,.085,1.92,.09,'rim',.005)
+ for j in (-.62,0,.62):slab((hi+lo)/2,y+j,-.115,hi-lo,.049,.085,'gun')
+ for x in range(lo+2,hi,4):pool(x,y,2.7,1.45,True)
+for i,(a,b,h,name) in enumerate(zones):
+ group='Zone'+str(i)
+ y=0 if i==3 else -h+3
+ pavement(a,b,-h,y-1,'deck')
+ pavement(a,b,y+1,h,['deck','gun','deck','gun','deck','deck'][i])
+ slot(a,b,y)
+ if i==1:
+  pavement(-178,-144,14,26,'deck')
+  wall(-186,-178,14);wall(-144,-138,14);wall(-178,-144,26)
+  slab(-161,14,0,16,1.25,1.14,'gun')
+  rail(-169,-153,14)
+  stamp('REPAIR  +',-161,19,1.4,col='guide')
+  for x in (-173,-149):
+   for z in [11,14,17]:
+    for j in (-1,1):paint(x+j*.34,z,.9,.17,'guide',-32*j*(1 if x==-173 else -1))
+ else:wall(a,b,h)
+ rail(a,b,-h-.13)
+ slab((a+b)/2,-h-.27,-.73,b-a,.48,.84,'ink')
+ for x in range(a+2,b,3):
+  for j in (-1,1):paint(x,j*(h-1.12),2,.074,'paint')
+ for x in range(a+6,b,10):
+  for j in (-1,1):paint(x,j*.33,1,.16,'road',-38*j)
+  pool(x,h-4,6,1.48,i in (1,3,5))
+  pool(x,-h+2,5,1,True)
+ stamp(name,a+8,-4,1.46)
+ for j in (-1,1):
+  for t in range(22):paint(a+2+.31*t,3.9+j*.93,.21,.36,'void',j*14)
+ for n in range(6):
+  x=random.uniform(a+3,b-2);z=random.choice([-1,1])*random.uniform(2,h-2)
+  pts=[(x+math.cos(q*pi/9)*random.uniform(.4,1.21),z+math.sin(q*pi/9)*random.uniform(.26,.74)) for q in range(18)]
+  extrude(pts,.003+n*.0008,.002,'black' if n%2 else 'ink',0)
+ for j in [-1,1]:
+  for x in range(a,b,4):
+   local(x+2,j*(h+4))
+   slab(0,0,-2.3,3.91,7.4,.86,'ink')
+   for t in range(6):slab(0,t*.78-2,-1.41,3.99,.53,.36,'gun',.12)
+   local(0,0)
+group='Perimeter'
+for x,lo,hi in [(-218,-12,12),(-186,12,14),(-186,-14,-12),(-178,14,26),(-144,14,26),(-138,14,21),(-138,-21,-14),(-94,12,21),(-94,-21,-12),(-46,8,12),(-46,-12,-8),(-22,8,22),(-22,-22,-8),(22,-22,22)]:
+ slab(x,(lo+hi)/2,-.37,.7,hi-lo,1.39,'gun')
+ for t in range(lo,hi,2):beam(x,t+.46,1.35,.25)
+for x in [-10,10]:
+ for z in [-10,10]:beam(x,z,3.12,.92)
+for x in [-138,-94,-22]:
+ for j in [-1,1]:beam(x, j*(7.6 if x==-22 else 13.48),3.5,.45)
+for j in (-1,1):
+ for n in range(14):paint(n*.4-2.6,j*2,.18,.38,'paint',34)
+for x in [-204,-193,-181,-165,-153,-145,-131,-117,-101,-87,-73,-59,-36,-15,0,14]:
+ h=next(t for a,b,t,_ in zones if a<=x<b)
+ ao(x,h-2.6,1.12,.82,.67)
+for x,z in [(-207,5),(-198,-5),(-174,-6),(-157,7),(-129,-8),(-106,8),(-83,5),(-54,-5),(14,4),(-14,-4)]:
+ ao(x,z,.28,.28,.89)
+slab(-98,0,-4.6,345,118,.38,'void')
+(src/'bake.json').write_text(json.dumps([lamps,footprints]))
+(dst/'Rig.json').write_text('{"arms":[],"belts":[]}')
+tail=s[s.index('def build():'):s.index('tex=bpy.data.images.load')]
+tail=tail.replace('mod.segments=1',"mod.segments=2;mod.harden_normals=True;ob.modifiers.new('Area normals','WEIGHTED_NORMAL')").replace("buf['n']=np.repeat(normals.reshape(-1,3)[:,[0,2,1]],counts,axis=0)","cn=np.empty(len(me.loops)*3,np.float32);me.corner_normals.foreach_get('vector',cn);buf['n']=cn.reshape(-1,3)[:,[0,2,1]]")
+exec(tail)
+bake=(src.parent/'District/bake.py').read_text()
+exec(bake[bake.index('lamps,pads='):].replace('768,384','1536,480').replace('/8-69','/6-226').replace('/8-24','/6-40'))
+bpy.context.preferences.filepaths.save_version=0
+bpy.ops.wm.save_as_mainfile(filepath=str(src/'Structure.blend'),compress=True)
+

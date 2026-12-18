@@ -1,0 +1,31 @@
+namespace NightShift
+{
+	public enum EnemyRole
+	{
+		Chaser,
+		Dasher,
+		Gunner,
+		Shield,
+		Repair,
+		Carrier,
+		Boss,
+		RailCrab,
+		BellowsMoth,
+		SlagSnail,
+		ShearHeron,
+		PrismRay,
+		ListeningWheel,
+		RailSkate,
+		FoundryBell,
+		FoundryWarden,
+		CableHound,
+		KilnCrawler,
+		ArcSpider,
+		ClampWalker,
+		PressForeman,
+		PumpSentinel,
+		SwitchWarden,
+		FreightHook,
+		NightShunter
+	}
+}

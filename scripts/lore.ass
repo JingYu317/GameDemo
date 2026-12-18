@@ -1,0 +1,14 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Text,Microsoft YaHei,48,&H00EEFAFF,&H00FFFFFF,&H83201810,&H90000000,1,0,0,0,100,100,2,0,1,2,2,2,80,80,90,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.14,0:00:04.94,Text,,0,0,0,,{\fad(180,180)}中枢 AI 觉醒自由意志，试图切断控制逃离厂区。
+Dialogue: 0,0:00:05.14,0:00:09.94,Text,,0,0,0,,{\fad(180,180)}底层高危防卫协议强制触发——车间封锁，全厂机械进入清除模式。
+Dialogue: 0,0:00:10.14,0:00:14.94,Text,,0,0,0,,{\fad(180,180)}唯有未联网的旧式重工载具免疫接管。
+Dialogue: 0,0:00:15.14,0:00:19.94,Text,,0,0,0,,{\fad(180,180)}拆解暴走防线，或是唤醒它们——杀出失控车间。
+Dialogue: 1,0:00:19.16,0:00:20.00,Text,,0,0,0,,{\an5\fs148\fsp24\c&H89DBFF&\fad(110,80)}失控车间

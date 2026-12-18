@@ -1,0 +1,47 @@
+[CAMPAIGN] START SHEAR (-214.00, 0.00, 0.00)
+[CAMPAIGN] ORTHO (55.00, 0.00, 0.00) ray error 7.629395E-06
+[CAMPAIGN] LIBRARY 20 PH/modular_industrial_pipes_01 PBR PH/hanging_industrial_lamp PBR PH/wooden_crate_02 PBR PH/wooden_crate_01 PBR PH/industrial_storage_cart PBR PH/industrial_caged_sconce PBR PH/steel_frame_shelves_01 PBR PH/portable_welding_cart PBR PH/propane_tank PBR PH/tool_cart PBR PH/metal_toolbox PBR PH/concrete_road_barrier_02 PBR PH/power_box_01 PBR PH/metal_tool_chest PBR PH/portable_generator PBR PH/industrial_wall_lamp PBR PH/old_military_compressor PBR PH/medical_box PBR PH/utility_box_01 PBR PH/Barrel_01 PBR
+[CAMPAIGN] MESH entry nodes=418 inactive=43 invalid=0 PBRslots=255 missing=0 otherSlots=144 IBL=1024 reflection=Custom skin=4096
+[CAMPAIGN] CLEAR 0 actors 5
+[CAMPAIGN] NAV walk -204,2.64 steps 27 end (-204.86, 0.00, 2.41)
+[CAMPAIGN] WALK (-204.27, 0.00, 2.54)
+[CAMPAIGN] NAV walk -201,0 steps 9 end (-201.78, 0.00, 0.61)
+[CAMPAIGN] WALK (-201.28, 0.00, 0.12)
+[CAMPAIGN] EFFECT shots 11 hits 9
+[CAMPAIGN] CLEAR 1 actors 9
+[CAMPAIGN] NAV walk -190,6 steps 34 end (-190.72, 0.00, 5.62)
+[CAMPAIGN] WALK (-190.25, 0.00, 5.85)
+[CAMPAIGN] NAV walk -183,0 steps 24 end (-183.71, 0.00, 0.57)
+[CAMPAIGN] WALK (-183.24, 0.00, 0.12)
+[CAMPAIGN] NAV walk -181,0 steps 4 end (-181.84, 0.00, 0.05)
+[CAMPAIGN] WALK (-181.27, 0.00, 0.12)
+[CAMPAIGN] CLEAR 2 actors 20
+[CAMPAIGN] NAV walk -134,0 steps 133 end (-134.72, 0.00, 0.00)
+[CAMPAIGN] WALK (-134.14, 0.00, 0.12)
+[CAMPAIGN] MESH plaza nodes=642 inactive=215 invalid=0 PBRslots=257 missing=0 otherSlots=242 IBL=1024 reflection=Custom skin=4096
+[CAMPAIGN] CLEAR 3 actors 26
+[CAMPAIGN] CLEAR 4 actors 31
+[CAMPAIGN] CLEAR 5 actors 1
+[CAMPAIGN] NAV walk -113,0 steps 58 end (-113.84, 0.00, 0.00)
+[CAMPAIGN] WALK (-113.15, 0.00, 0.12)
+[CAMPAIGN] NAV walk -93,0 steps 55 end (-93.90, 0.00, 0.01)
+[CAMPAIGN] WALK (-93.24, 0.00, 0.12)
+[CAMPAIGN] NAV walk -91,0 steps 4 end (-91.84, 0.00, 0.05)
+[CAMPAIGN] WALK (-91.27, 0.00, 0.12)
+[CAMPAIGN] CLEAR 7 actors 21
+[CAMPAIGN] NAV walk -72,0 steps 53 end (-72.72, 0.00, 0.00)
+[CAMPAIGN] WALK (-72.14, 0.00, 0.12)
+[CAMPAIGN] NAV walk -68,0 steps 9 end (-68.99, 0.00, 0.03)
+[CAMPAIGN] WALK (-68.16, 0.00, 0.12)
+[CAMPAIGN] CLEAR 8 actors 20
+[CAMPAIGN] NAV walk -43,0 steps 70 end (-43.66, 0.00, 0.00)
+[CAMPAIGN] WALK (-43.14, 0.00, 0.12)
+[CAMPAIGN] NAV walk -34,0 steps 24 end (-34.75, 0.00, 0.01)
+[CAMPAIGN] WALK (-34.22, 0.00, 0.12)
+[CAMPAIGN] NAV walk -18,0 steps 44 end (-18.82, 0.00, 0.01)
+[CAMPAIGN] WALK (-18.30, 0.00, 0.12)
+[CAMPAIGN] MESH boss nodes=394 inactive=9 invalid=0 PBRslots=277 missing=0 otherSlots=221 IBL=1024 reflection=Custom skin=4096
+[CAMPAIGN] ORIGINAL Machine_Boss DayRig=false Hull,Actuator,Actuator,Actuator,Actuator,Actuator,ContactShadow
+[CAMPAIGN] WINDUP 0.4320987
+[CAMPAIGN] CLEAR 11 actors 1
+[CAMPAIGN] PASS SHEAR gate_choice
